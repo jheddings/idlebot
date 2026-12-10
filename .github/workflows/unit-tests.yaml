@@ -13,6 +13,11 @@ jobs:
 
     runs-on: ubuntu-latest
 
+    env:
+      # ubuntu-26.04 ships an older system python3.14 than requires-python
+      # allows; uv would pick it over downloading a managed build and fail
+      UV_PYTHON_PREFERENCE: only-managed
+
     strategy:
       fail-fast: false
       matrix:
