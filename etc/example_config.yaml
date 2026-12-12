@@ -20,7 +20,8 @@ idlerpg:
   game_bot: bot
 
 
-# configure player info
+# configure player info -- any value may refer to an environment variable as
+# ${NAME}, e.g. password: "${IDLERPG_PASSWORD}"; use $$ for a literal $
 player:
   name: idlebot
   password: TTTTTTTT
